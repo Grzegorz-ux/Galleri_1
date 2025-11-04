@@ -1,0 +1,53 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 20px;
+  background: rgb(212, 212, 212);
+}
+
+header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* GRID GALLERY */
+
+.gallery {
+  display: grid;
+  gap: 15px;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+/* Pictures */
+
+.gallery img {
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+
+/* Text below the images */
+
+figcaption {
+  text-align: center;
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+/* RESPONSIVE - Mobile */
+
+@media (max-width: 800px) {
+  .gallery {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+/* Responsive - very small screen */
+
+@media (max-widht: 500px) {
+  .gallery {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+
